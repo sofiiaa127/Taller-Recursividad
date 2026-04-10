@@ -1,0 +1,31 @@
+# Taller de Recursividad en Java
+
+##  Estudiante
+
+Lenoree Sofia Muñoz Lopez 
+
+##  Descripción
+
+Este repositorio contiene la solución del taller de funciones recursivas en Java.
+
+Se desarrollaron 14 ejercicios que aplican recursividad para resolver distintos problemas matemáticos y de manejo de datos.
+
+
+##  Instrucciones de ejecución
+
+1. Abrir la carpeta del proyecto `TALLER-RECURSIVIDAD`
+2. Abrir la terminal en el archivo que quiera ejecutar de la carpeta `src`
+3. Compilar el programa:
+   `javac NombreArchivo.java`
+
+4. Ejecutar el programa:
+   `java NombreArchivo`
+
+ Ejemplo:
+`javac Factorial.java`
+`java Factorial`
+
+Al ejecutarlo, el programa pedira ingresar datos por teclado.
+Hacer click en la terminal y escribir los numeros o textos solicitados y presionar la tecla Enter para ver el resultado.
+
+
